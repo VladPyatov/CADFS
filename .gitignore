@@ -5,8 +5,7 @@
 .env copy*
 
 # Onshape API credentials
-creds/*.json
-!creds/.gitkeep
+creds/onshape_accounts.json
 
 # Dataset and artifacts (download via README)
 data/
