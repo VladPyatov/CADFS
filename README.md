@@ -351,7 +351,7 @@ This saves the predicted FeatureScript programs at `data/inference/CADFS_text/{m
 __________
 
 ## 8. FeatureScript rendering
-To obtain B-reps from the predicted FeatureScript code, create an Onshape account, generate API keys for your team, and put the credentials in `creds/onshape_accounts.json`.
+To obtain B-reps from the predicted FeatureScript code, create an Onshape account, generate API keys for your team members, and put the credentials in `creds/onshape_accounts.json`.
 ```bash
 cp creds/onshape_accounts_example.json creds/onshape_accounts.json
 ```
